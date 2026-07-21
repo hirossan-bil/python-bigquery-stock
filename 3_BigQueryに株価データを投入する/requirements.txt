@@ -1,0 +1,4 @@
+google-cloud-bigquery
+pandas
+yfinance
+db-dtypes
