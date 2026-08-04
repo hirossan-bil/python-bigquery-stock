@@ -180,7 +180,7 @@ cp samplecode/config.py samplecode/config_local.py   # 必要に応じて
 
 ## ＜ 関連リンク ＞
 
-- note記事6（この検証の本編）：[note記事6のURLに差し替え]
+- note記事6（この検証の本編）：[[note記事6](https://note.com/hirokkuma/n/ncda50c588d0a)]
 - [article-5](../article-5)（ランダムエントリーのベースライン）
 - X（進捗発信）：[@HIROSSAN_BIL](https://x.com/HIROSSAN_BIL)
 
